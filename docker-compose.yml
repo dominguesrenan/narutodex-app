@@ -1,0 +1,17 @@
+version: "3.8"
+
+services:
+  narutodex_app:
+    build: .
+    container_name: narutodex_app-terminal
+    working_dir: /usr/src/app
+    volumes:
+      - .:/usr/src/app
+    ports:
+      - "19000:19000"
+      - "19001:19001"
+      - "19002:19002"
+      - "3001:3001"
+      - "8081:8081"
+    tty: true
+    stdin_open: true
